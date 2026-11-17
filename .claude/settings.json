@@ -1,5 +1,43 @@
 {
   "enabledPlugins": {
     "unity@claude-plugins-official": true
+  },
+  "permissions": {
+    "deny": [
+      "Edit(*.unity)",
+      "Edit(*.prefab)",
+      "Edit(*.asset)",
+      "Edit(*.meta)",
+      "Edit(*.mat)",
+      "Edit(*.anim)",
+      "Edit(*.controller)",
+      "Edit(*.overrideController)",
+      "Edit(*.mask)",
+      "Edit(*.playable)",
+      "Edit(*.signal)",
+      "Edit(*.mixer)",
+      "Edit(*.lighting)",
+      "Edit(*.renderTexture)",
+      "Edit(*.spriteatlas)",
+      "Edit(*.terrainlayer)",
+      "Edit(*.physicMaterial)",
+      "Edit(*.physicsMaterial)",
+      "Edit(/ProjectSettings/**)",
+      "Edit(/Packages/packages-lock.json)",
+      "Edit(/Library/**)"
+    ],
+    "ask": [
+      "Edit(/Packages/manifest.json)",
+      "Edit(*.inputactions)",
+      "Bash(unity eval *)",
+      "PowerShell(unity eval *)",
+      "Bash(git push *)",
+      "PowerShell(git push *)",
+      "Bash(git reset *)",
+      "PowerShell(git reset *)",
+      "Bash(git clean *)",
+      "PowerShell(git clean *)"
+    ],
+    "disableBypassPermissionsMode": "disable"
   }
 }
