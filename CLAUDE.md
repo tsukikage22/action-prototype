@@ -5,7 +5,7 @@
 
 ## 環境
 
-- Unity 6000.6.Xf1 / URP / 入力は Input System のみ
+- Unity 6000.6.5f1 / URP / 入力は Input System のみ
 - エディタの操作は Unity CLI（Pipelineパッケージ経由）で行う．Unity AI Assistant は使わない
 - Cinemachine は 3.x（名前空間 Unity.Cinemachine）．CM2 のコンポーネント名や API は使わない
 
