@@ -116,3 +116,6 @@ InitTestScene*.unity*
 # Packagesを追跡対象外にする
 /[Aa]ssets/[Pp]ackages/
 /[Aa]ssets/[Pp]ackages.meta
+
+# vscodeの設定ファイルを除外
+.vscode/
