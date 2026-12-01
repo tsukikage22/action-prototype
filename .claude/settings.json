@@ -24,7 +24,8 @@
       "Edit(*.physicsMaterial)",
       "Edit(/ProjectSettings/**)",
       "Edit(/Packages/packages-lock.json)",
-      "Edit(/Library/**)"
+      "Edit(/Library/**)",
+      "Edit(/Assets/Packages/**)"
     ],
     "ask": [
       "Edit(/Packages/manifest.json)",
@@ -36,7 +37,9 @@
       "Bash(git reset *)",
       "PowerShell(git reset *)",
       "Bash(git clean *)",
-      "PowerShell(git clean *)"
+      "PowerShell(git clean *)",
+      "Edit(/Assets/packages.config)",
+      "Edit(/Assets/NuGet.config)"
     ],
     "disableBypassPermissionsMode": "disable"
   }
