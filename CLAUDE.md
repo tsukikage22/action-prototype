@@ -29,4 +29,34 @@
 - 複数ファイルにまたがる変更は，plan mode で計画を示してから着手する
 - ゲームプレイのコードはブランチで作業し，main へは PR 経由でマージする
 - コミットメッセージは日本語
-- R3 はイベント通知と UI への値反映に限る．戦闘の状態遷移・攻撃判定・入力受付には使わない
+
+## 技術選択
+
+用途ごとに使うものを固定する．表にないライブラリを追加・使用する場合は，先に提案して確認を取る．
+
+| 用途                               | 使う                                 | 使わない                               |
+| ---------------------------------- | ------------------------------------ | -------------------------------------- |
+| イベント通知，UIへの値反映         | R3（`using R3;`）                    | UniRx，C#の `event` の多用             |
+| 戦闘の状態遷移，攻撃判定，入力受付 | 明示的なステートマシン（自作）       | R3                                     |
+| 非同期の待機                       | UniTask                              | `Awaitable`，コルーチン                |
+| 入力                               | Input System                         | `UnityEngine.Input`（旧Input Manager） |
+| カメラ                             | Cinemachine 3（`Unity.Cinemachine`） | Cinemachine 2のAPI                     |
+
+## R3を使う時
+
+- 購読は `AddTo(this)` などで，必ずオブジェクトの寿命に結びつける
+- 時間系のオペレーターを使う時は，ヒットストップ（timeScaleの変更）の影響を受けるべきかを明記し，TimeProvider / FrameProvider を意図して選ぶ
+- R3にはUniRxと名前や挙動が異なるAPIがある．不確かなAPIは推測せず，`Assets/Packages/R3.*/lib/` 以下の `R3.xml` と，`Library/PackageCache/` 内のR3.Unityのソースで確認する
+
+## UniTaskを使う時
+
+- 非同期メソッドには CancellationToken を渡す．MonoBehaviour の処理では `destroyCancellationToken` を使い，破棄後に処理が続かないようにする
+- `async void` は使わない．完了を待たずに開始する処理は `UniTaskVoid` を返し，呼び出し側で `.Forget()` する
+- `UniTask.Delay` などで待つ時は，ヒットストップの影響を受けるべきかを考え，`DelayType` を明示する
+- 同じ UniTask を2回 await しない（必要な場合は `.Preserve()` を使う）
+- 不確かなAPIは推測せず，`Library/PackageCache/` 内の UniTask のソースで確認する
+
+## 参照資料（必要な時に読む）
+
+- ライブラリの追加・削除を検討する時：`docs/libraries.md` を読み，見送った理由と再検討の条件を踏まえて提案する．導入は私の指示を待つ
+- 作品の企画と設計判断（作成中）：`docs/design.md`
