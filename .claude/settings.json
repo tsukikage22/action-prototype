@@ -25,7 +25,8 @@
       "Edit(/ProjectSettings/**)",
       "Edit(/Packages/packages-lock.json)",
       "Edit(/Library/**)",
-      "Edit(/Assets/Packages/**)"
+      "Edit(/Assets/Packages/**)",
+      "Edit(/Assets/ThirdParty/**)"
     ],
     "ask": [
       "Edit(/Packages/manifest.json)",

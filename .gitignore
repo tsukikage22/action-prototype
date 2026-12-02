@@ -119,3 +119,7 @@ InitTestScene*.unity*
 
 # vscodeの設定ファイルを除外
 .vscode/
+
+# 外部アセットの置き場所
+/[Aa]ssets/[Tt]hird[Pp]arty/
+/[Aa]ssets/[Tt]hird[Pp]arty.meta
