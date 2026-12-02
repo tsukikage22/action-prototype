@@ -19,7 +19,7 @@
 | UniTask | OSS（MIT） | git URL（リリースタグで固定） | 非同期処理（演出の流れ，シーンの読み込みなど） | 非同期はUniTaskに統一し，`Awaitable` とコルーチンは使わない．戦闘コアには使わない |
 | NuGetForUnity | OSS（MIT） | git URL | R3コアをNuGetから導入するため | `Assets/Packages/` はgitで追跡しない（clone後に自動復元） |
 | Input System | 公式 | Unity Registry | 入力 | 旧Input Manager（`UnityEngine.Input`）は使わない |
-| Cinemachine 3 | 公式（6.6でコアパッケージ） | Unity同梱 | カメラ，被弾時の揺れ（Impulse） | Cinemachine 2のAPIは使わない |
+| Cinemachine 3（`com.unity.cinemachine` 6.6.0） | 公式（6.6でコアパッケージ） | Unity同梱．ただし manifest への追加が必要（`unity command package add --name com.unity.cinemachine@6.6.0`） | カメラ，被弾時の揺れ（Impulse） | Cinemachine 2のAPIは使わない |
 | Animation Rigging | 公式（6.6でコアパッケージ） | Unity同梱 | IK（視線，足の接地など） | — |
 | Unity Pipeline | 公式 | Unity CLI（`unity pipeline install`） | Claude CodeからUnity CLI経由でエディタを操作する | 開発用．配布ビルドではRuntime serverを有効にしない |
 
