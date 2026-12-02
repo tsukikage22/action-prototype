@@ -30,8 +30,6 @@
     "ask": [
       "Edit(/Packages/manifest.json)",
       "Edit(*.inputactions)",
-      "Bash(unity eval *)",
-      "PowerShell(unity eval *)",
       "Bash(git push *)",
       "PowerShell(git push *)",
       "Bash(git reset *)",
@@ -39,7 +37,19 @@
       "Bash(git clean *)",
       "PowerShell(git clean *)",
       "Edit(/Assets/packages.config)",
-      "Edit(/Assets/NuGet.config)"
+      "Edit(/Assets/NuGet.config)",
+      "Bash(unity command script *)",
+      "Bash(unity cmd script *)",
+      "PowerShell(unity command script *)",
+      "PowerShell(unity cmd script *)",
+      "Bash(unity Command package *)",
+      "Bash(unity cmd package *)",
+      "PowerShell(unity Command package *)",
+      "PowerShell(unity cmd package *)",
+      "Bash(unity command settings*)",
+      "Bash(unity cmd settings*)",
+      "PowerShell(unity command settings*)",
+      "PowerShell(unity cmd settings*)"
     ],
     "disableBypassPermissionsMode": "disable"
   }
