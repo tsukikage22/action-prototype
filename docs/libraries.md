@@ -3,7 +3,7 @@
 このプロジェクトで導入済み，導入を検討中，見送っているライブラリと，その判断理由をまとめる．
 ライブラリを追加・削除したら，このファイルとCLAUDE.mdの「技術選択」の表を両方更新する．
 
-最終更新：2026-12-01
+最終更新：2026-12-02
 
 ## 方針
 
@@ -19,8 +19,8 @@
 | UniTask | OSS（MIT） | git URL（リリースタグで固定） | 非同期処理（演出の流れ，シーンの読み込みなど） | 非同期はUniTaskに統一し，`Awaitable` とコルーチンは使わない．戦闘コアには使わない |
 | NuGetForUnity | OSS（MIT） | git URL | R3コアをNuGetから導入するため | `Assets/Packages/` はgitで追跡しない（clone後に自動復元） |
 | Input System | 公式 | Unity Registry | 入力 | 旧Input Manager（`UnityEngine.Input`）は使わない |
-| Cinemachine 3 | 公式（6.6でコアパッケージ） | Unity同梱 | カメラ，被弾時の揺れ（Impulse） | Cinemachine 2のAPIは使わない |
-| Animation Rigging | 公式（6.6でコアパッケージ） | Unity同梱 | IK（視線，足の接地など） | — |
+| Cinemachine 3 | 公式（6.6でコアパッケージ） | Package Manager で明示的に追加（`com.unity.cinemachine` 6.6.0） | カメラ，被弾時の揺れ（Impulse） | Cinemachine 2のAPIは使わない |
+| Animation Rigging | 公式（6.6でコアパッケージ） | Package Manager で明示的に追加（`com.unity.animation.rigging` 6.6.0） | IK（視線，足の接地など） | — |
 | Unity Pipeline | 公式 | Unity CLI（`unity pipeline install`） | Claude CodeからUnity CLI経由でエディタを操作する | 開発用．配布ビルドではRuntime serverを有効にしない |
 
 ## 導入を判断中
