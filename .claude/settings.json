@@ -43,14 +43,32 @@
       "Bash(unity cmd script *)",
       "PowerShell(unity command script *)",
       "PowerShell(unity cmd script *)",
-      "Bash(unity Command package *)",
+      "Bash(unity command package *)",
       "Bash(unity cmd package *)",
-      "PowerShell(unity Command package *)",
+      "PowerShell(unity command package *)",
       "PowerShell(unity cmd package *)",
       "Bash(unity command settings*)",
       "Bash(unity cmd settings*)",
       "PowerShell(unity command settings*)",
-      "PowerShell(unity cmd settings*)"
+      "PowerShell(unity cmd settings*)",
+      "Bash(unity command editor invoke_menu *)",
+      "Bash(unity cmd editor invoke_menu *)",
+      "PowerShell(unity command editor invoke_menu *)",
+      "PowerShell(unity cmd editor invoke_menu *)"
+    ],
+    "allow": [
+      "Bash(unity --version)",
+      "PowerShell(unity --version)",
+      "Bash(unity status *)",
+      "PowerShell(unity status *)",
+      "Bash(unity doctor *)",
+      "PowerShell(unity doctor *)",
+      "Bash(unity recompile *)",
+      "PowerShell(unity recompile *)",
+      "Bash(unity command console get *)",
+      "Bash(unity cmd console get *)",
+      "PowerShell(unity command console get *)",
+      "PowerShell(unity cmd console get *)"
     ],
     "disableBypassPermissionsMode": "disable"
   }
